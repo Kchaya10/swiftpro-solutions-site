@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SwiftPro Solutions | Home</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header>
+    <nav>
+      <a href="index.html"><img src="logo.png" alt="SwiftPro Solutions Logo" class="logo"></a>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="results.html">Results</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html" class="contact-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>We solve your problem before the coffee’s cold.</h1>
+    <h2>High-impact business consulting & procurement solutions — delivered at speed.</h2>
+    <p class="credibility">Trusted by global traders, import/export leaders, and high-growth service businesses.</p>
+    <a href="contact.html" class="cta-button">Book a Consultation</a>
+  </section>
+
+  <!-- Core Services Snapshot -->
+  <section id="services-overview">
+    <h2>Our Core Services</h2>
+    <div class="service-cards">
+      <div class="service">
+        <!-- Icon could be placed here -->
+        <h3>Procurement Consulting</h3>
+        <p>Streamline your supply chain and negotiate better deals, fast.</p>
+      </div>
+      <div class="service">
+        <h3>Financial &amp; Investment Consulting</h3>
+        <p>Optimize finances and prepare your business to attract investors.</p>
+      </div>
+      <div class="service">
+        <h3>Marketing Management Consulting</h3>
+        <p>Boost your brand and customer reach with effective marketing strategies.</p>
+      </div>
+    </div>
+    <p class="more-services"><a href="services.html">Explore All Services &raquo;</a></p>
+  </section>
+
+  <!-- Testimonials Carousel (static for now) -->
+  <section id="testimonials">
+    <h2>What Our Clients Say</h2>
+    <blockquote>"SwiftPro helped us save 30% on procurement costs in just a month!" – John D.</blockquote>
+    <blockquote>"The team delivered beyond expectations, ahead of schedule." – Sarah K.</blockquote>
+  </section>
+
+  <!-- Quick-Start Packages Section -->
+  <section id="packages">
+    <h2>Kickstart Your Business – R1500 Packages</h2>
+    <div class="packages">
+      <div class="package">
+        <h3>Business Starter</h3>
+        <p>Launch your business with a solid foundation: quick business plan, basic branding, and one-on-one consulting to get you started right.</p>
+        <p><strong>Price: R1500</strong></p>
+        <div class="payment-options">
+          <a href="#" class="payfast-btn"><img src="https://payfast.io/blog/images/buttons/buynow_basic_logo.gif" alt="Buy Now with PayFast"></a>
+          <button class="apple-pay-btn">Apple Pay</button>
+        </div>
+      </div>
+      <div class="package">
+        <h3>Online Presence Boost</h3>
+        <p>Get a professional website and social media setup quickly, so your customers can find you online from day one.</p>
+        <p><strong>Price: R1500</strong></p>
+        <div class="payment-options">
+          <a href="#" class="payfast-btn"><img src="https://payfast.io/blog/images/buttons/buynow_basic_logo.gif" alt="Buy Now with PayFast"></a>
+          <button class="apple-pay-btn">Apple Pay</button>
+        </div>
+      </div>
+      <div class="package">
+        <h3>Investor-Ready Bundle</h3>
+        <p>Polish your pitch deck, financial projections, and strategy documents to impress investors and raise capital.</p>
+        <p><strong>Price: R1500</strong></p>
+        <div class="payment-options">
+          <a href="#" class="payfast-btn"><img src="https://payfast.io/blog/images/buttons/buynow_basic_logo.gif" alt="Buy Now with PayFast"></a>
+          <button class="apple-pay-btn">Apple Pay</button>
+        </div>
+      </div>
+      <div class="package">
+        <h3>Social Media Kickstart</h3>
+        <p>Jumpstart your social media with a content plan, initial posts, and analytics setup to grow your online following.</p>
+        <p><strong>Price: R1500</strong></p>
+        <div class="payment-options">
+          <a href="#" class="payfast-btn"><img src="https://payfast.io/blog/images/buttons/buynow_basic_logo.gif" alt="Buy Now with PayFast"></a>
+          <button class="apple-pay-btn">Apple Pay</button>
+        </div>
+      </div>
+      <div class="package">
+        <h3>Side Hustle to Business</h3>
+        <p>Turn your side project into a full-fledged business with entity registration guidance, branding, and a growth roadmap.</p>
+        <p><strong>Price: R1500</strong></p>
+        <div class="payment-options">
+          <a href="#" class="payfast-btn"><img src="https://payfast.io/blog/images/buttons/buynow_basic_logo.gif" alt="Buy Now with PayFast"></a>
+          <button class="apple-pay-btn">Apple Pay</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 SwiftPro Solutions. All rights reserved.</p>
+  </footer>
+</body>
+</html>
